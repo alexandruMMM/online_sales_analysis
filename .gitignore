@@ -1,0 +1,10 @@
+# Confidential data
+config.json
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
